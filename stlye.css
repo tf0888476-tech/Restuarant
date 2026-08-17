@@ -1,0 +1,187 @@
+/* Simple CSS for Kehinde's Restaurant */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background-color: #6b3e26;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main sections */
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    margin: 25px 15px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+h2 {
+    color: #6b3e26;
+    border-bottom: 2px solid #d9a441;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #6b3e26;
+    margin-top: 30px;
+}
+
+/* Home section */
+
+#home {
+    text-align: center;
+}
+
+#home img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Menu */
+
+#menu img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+#menu p {
+    line-height: 1.6;
+}
+
+/* List */
+
+ul {
+    line-height: 2;
+}
+
+/* Contact */
+
+#contact a {
+    color: #6b3e26;
+}
+
+#contact a:hover {
+    color: #d08b16;
+}
+
+/* Form */
+
+form {
+    max-width: 500px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #6b3e26;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8a5235;
+}
+
+/* Footer */
+
+footer {
+    background-color: #6b3e26;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer hr {
+    display: none;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    section {
+        margin: 15px 10px;
+        padding: 20px;
+    }
+
+    #home img,
+    #menu img {
+        width: 100%;
+    }
+}
